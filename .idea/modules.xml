@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/Assignment Tasks/Assignment Tasks.iml" filepath="$PROJECT_DIR$/Assignment Tasks/Assignment Tasks.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/Lab 4 - Secondary Data Structures [JAVA].iml" filepath="$PROJECT_DIR$/.idea/Lab 4 - Secondary Data Structures [JAVA].iml" />
+      <module fileurl="file://$PROJECT_DIR$/Lab Tasks/Lab Tasks.iml" filepath="$PROJECT_DIR$/Lab Tasks/Lab Tasks.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Ungraded Tasks/Ungraded Tasks.iml" filepath="$PROJECT_DIR$/Ungraded Tasks/Ungraded Tasks.iml" />
+    </modules>
+  </component>
+</project>
